@@ -1,0 +1,130 @@
+{
+ "projectInfo": {
+  "name": "prj",
+  "path": "hcl_67b4d7204110",
+  "visibility": "2",
+  "introduction": "",
+  "label": []
+ },
+ "deviceInfoList": [
+  {
+   "resourceName": "核心路由器",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\核心路由器.cfg"
+  },
+  {
+   "resourceName": "外网",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\外网.cfg"
+  },
+  {
+   "resourceName": "交换机1",
+   "resourceCategory": "交换机",
+   "resourceModel": "S5820V2-54QS-GE",
+   "resourceVersion": "CMW7.1.075-A7571",
+   "configPath": "DeviceConfig\\交换机1.cfg"
+  },
+  {
+   "resourceName": "经理办公室",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\经理办公室.cfg"
+  },
+  {
+   "resourceName": "IT部",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\IT部.cfg"
+  },
+  {
+   "resourceName": "交换机2",
+   "resourceCategory": "交换机",
+   "resourceModel": "S5820V2-54QS-GE",
+   "resourceVersion": "CMW7.1.075-A7571",
+   "configPath": "DeviceConfig\\交换机2.cfg"
+  },
+  {
+   "resourceName": "生产部",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\生产部.cfg"
+  },
+  {
+   "resourceName": "研发部",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\研发部.cfg"
+  },
+  {
+   "resourceName": "交换机3",
+   "resourceCategory": "交换机",
+   "resourceModel": "S5820V2-54QS-GE",
+   "resourceVersion": "CMW7.1.075-A7571",
+   "configPath": "DeviceConfig\\交换机3.cfg"
+  },
+  {
+   "resourceName": "交换机5",
+   "resourceCategory": "交换机",
+   "resourceModel": "S5820V2-54QS-GE",
+   "resourceVersion": "CMW7.1.075-A7571",
+   "configPath": "DeviceConfig\\交换机5.cfg"
+  },
+  {
+   "resourceName": "客服1",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\客服1.cfg"
+  },
+  {
+   "resourceName": "客服2",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\客服2.cfg"
+  },
+  {
+   "resourceName": "客服3",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\客服3.cfg"
+  },
+  {
+   "resourceName": "客服4",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\客服4.cfg"
+  },
+  {
+   "resourceName": "客服5",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\客服5.cfg"
+  },
+  {
+   "resourceName": "数据库服务器",
+   "resourceCategory": "终端",
+   "resourceModel": "PC",
+   "resourceVersion": "",
+   "configPath": "DeviceConfig\\数据库服务器.cfg"
+  },
+  {
+   "resourceName": "MSR36-20_3",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_3.cfg"
+  }
+ ]
+}
